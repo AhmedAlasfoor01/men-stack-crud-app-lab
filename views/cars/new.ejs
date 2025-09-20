@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Car</title>
+  
+</head>
+<body>
+    <h1>Add New Car</h1>
+    
+    <form method="POST" action="/cars">
+        <p>Make: <input type="text" name="make" required></p>
+        <p>Model: <input type="text" name="model" required></p>
+        <p>Year: <input type="number" name="year" required></p>
+        <p>Color: <input type="text" name="color" required></p>
+        <p>Price: <input type="number" name="price" required></p>
+        
+        <button type="submit" class="btn">Add Car</button>
+        <a href="/cars" class="btn">Cancel</a>
+    </form>
+</body>
+</html>

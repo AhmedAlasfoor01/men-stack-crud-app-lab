@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Car</title>
+ 
+</head>
+<body>
+    <h1>Edit Car</h1>
+    
+    <form method="POST" action="/cars/<%= car._id %>?_method=PUT">
+        <p>Make: <input type="text" name="make" value="<%= car.make %>" required></p>
+        <p>Model: <input type="text" name="model" value="<%= car.model %>" required></p>
+        <p>Year: <input type="number" name="year" value="<%= car.year %>" required></p>
+        <p>Color: <input type="text" name="color" value="<%= car.color %>" required></p>
+        <p>Price: <input type="number" name="price" value="<%= car.price %>" required></p>
+        
+        <button type="submit" class="btn">Update Car</button>
+        <a href="/cars/<%= car._id %>" class="btn">Cancel</a>
+    </form>
+</body>
+</html>

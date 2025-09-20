@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Car List</title>
+</head>
+<body>
+    <h1>Car Inventory</h1>
+
+    <a href="/cars/new" class="btn-green">Add New cars </a>
+
+     
+    <% cars.forEach(car => { %>
+        <div class="car">
+            <h3><%= car.year %> <%= car.make %> <%= car.model %></h3>
+            <p>Color: <%= car.color %></p>
+            <p>Price: $<%= car.price %></p>
+            
+            <a href="/cars/<%= car._id %>" class="btn btn-blue">View</a>
+            <a href="/cars/<%= car._id %>/edit" class="btn btn-yellow">Edit</a>
+            <form style="display:inline" method="POST" action="/cars/<%= car._id %>?_method=DELETE">
+                <button class="btn btn-red" onclick="return confirm('Delete this car?')">Delete</button>
+            </form>
+        </div>
+    <% }) %>
+</body>
+</html>
